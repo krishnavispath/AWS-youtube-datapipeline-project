@@ -1,0 +1,25 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "S3FullAccess",
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject",
+                "s3:PutObject",
+                "s3:ListBucket",
+                "s3:DeleteObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::yt-data-pipeline-bronze-april2026/*",
+                "arn:aws:s3:::yt-data-pipeline-bronze-april2026",
+                "arn:aws:s3:::yt-data-pipeline-silver-april2026/*",
+                "arn:aws:s3:::yt-data-pipeline-silver-april2026",
+                "arn:aws:s3:::yt-data-pipeline-gold-april2026/*",
+                "arn:aws:s3:::yt-data-pipeline-gold-april2026",
+                "arn:aws:s3:::yt-data-pipeline-scripts-april2026/*",
+                "arn:aws:s3:::yt-data-pipeline-scripts-april2026"
+            ]
+        }
+    ]
+}
